@@ -1,0 +1,225 @@
+/* HEADER */
+
+header {
+  background: white;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+  height: 70px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+/* LOGO */
+
+.logo {
+  font-size: 24px;
+
+  font-weight: bold;
+
+  color: var(--primary-color);
+}
+
+/* SEARCH */
+
+.search-box input {
+  width: 350px;
+
+  padding: 10px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+}
+
+/* LOGIN */
+
+.user-actions a {
+  font-weight: bold;
+}
+
+/* NAVBAR */
+
+nav {
+  background: var(--dark-color);
+}
+
+.nav-container {
+  height: 60px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 30px;
+}
+
+.nav-container a {
+  color: white;
+
+  transition: 0.3s;
+}
+
+.nav-container a:hover {
+  color: var(--primary-color);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark-color);
+
+  color: white;
+
+  padding: 40px 0;
+
+  margin-top: 50px;
+}
+
+/* SONG CARD */
+
+.song-card {
+  background: white;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+.song-card:hover {
+  transform: translateY(-5px);
+}
+
+.song-image {
+  height: 220px;
+  overflow: hidden;
+}
+
+.song-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.song-info {
+  padding: 15px;
+}
+
+.song-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.song-artist {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.play-btn {
+  background: #1db954;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 15px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+}
+
+/* =====================
+   ARTIST CARD
+===================== */
+
+.artist-card {
+  background: white;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  text-align: center;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+.artist-card:hover {
+  transform: translateY(-5px);
+}
+
+.artist-avatar {
+  width: 150px;
+
+  height: 150px;
+
+  margin: 20px auto;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+}
+
+.artist-avatar img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.artist-name {
+  font-size: 20px;
+
+  font-weight: bold;
+
+  margin-bottom: 10px;
+}
+
+.artist-song-count {
+  color: gray;
+
+  margin-bottom: 20px;
+}
+
+/* HEADER LINKS */
+
+.header-links {
+  display: flex;
+
+  gap: 20px;
+
+  font-weight: 600;
+}
+
+/* USER ACTIONS */
+
+.user-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.user-actions a {
+  font-weight: bold;
+}

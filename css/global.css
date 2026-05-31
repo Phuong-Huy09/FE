@@ -1,0 +1,57 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT */
+
+:root {
+  --primary-color: #1db954;
+
+  --dark-color: #121212;
+
+  --white: #ffffff;
+
+  --light: #f5f5f5;
+
+  --gray: #888888;
+}
+
+/* BODY */
+
+body {
+  font-family: Arial, sans-serif;
+
+  background-color: var(--light);
+
+  color: var(--dark-color);
+}
+
+/* LINK */
+
+a {
+  text-decoration: none;
+
+  color: inherit;
+}
+
+/* IMAGE */
+
+img {
+  width: 100%;
+
+  display: block;
+}
+
+/* CONTAINER */
+
+.container {
+  width: 90%;
+
+  max-width: 1200px;
+
+  margin: auto;
+}
