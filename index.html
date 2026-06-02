@@ -2,162 +2,205 @@
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>WEB NHẠC</title>
-
-    <!-- CSS -->
+    <title>NhacVN - Nghe nhạc trực tuyến</title>
 
     <link rel="stylesheet" href="css/global.css" />
-
     <link rel="stylesheet" href="css/components.css" />
-
     <link rel="stylesheet" href="css/home.css" />
   </head>
 
   <body>
     <!-- HEADER -->
 
-    <header>
-      <div class="container header-container">
-        <div class="logo">WEB NHẠC</div>
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <img src="assets/logo/nhac_vn.png" alt="nhac_vn" />
+        </div>
 
         <div class="search-box">
-          <input type="text" placeholder="Tìm bài hát, nghệ sĩ..." />
+          <input type="text" placeholder="Bạn muốn nghe gì hôm nay?" />
         </div>
+      </div>
 
-        <div class="user-actions">
-          <a href="pages/login.html"> Đăng nhập </a>
-        </div>
+      <div class="header-right">
+        <a href="#">Premium</a>
+
+        <a href="#">Podcast</a>
+
+        <a href="#">Hỗ trợ</a>
+
+        <a href="pages/register.html"> Đăng ký </a>
+
+        <a href="pages/login.html" class="login-btn"> Đăng nhập </a>
       </div>
     </header>
 
-    <!-- NAVBAR -->
+    <!-- MAIN LAYOUT -->
 
-    <nav>
-      <div class="container nav-container">
-        <a href="index.html"> Trang chủ </a>
+    <div class="app-layout">
+      <!-- SIDEBAR -->
 
-        <a href="pages/songs.html"> Bài hát </a>
+      <aside class="sidebar">
+        <ul>
+          <li>🏠 Trang chủ</li>
 
-        <a href="pages/artists.html"> Nghệ sĩ </a>
+          <li>🔍 Khám phá</li>
 
-        <a href="pages/genres.html"> Thể loại </a>
-      </div>
-    </nav>
+          <li>🎵 Thư viện</li>
 
-    <!-- MAIN -->
+          <li>❤️ Yêu thích</li>
 
-    <main class="container">
-      <!-- BANNER -->
+          <li>📜 Lịch sử nghe</li>
 
-      <section class="banner">
-        <h1>Chào mừng đến với WEB NHẠC</h1>
-      </section>
+          <li>🎧 Playlist của tôi</li>
+        </ul>
 
-      <!-- NHẠC NỔI BẬT -->
+        <div class="sidebar-box">
+          <h3>Tạo danh sách phát đầu tiên</h3>
 
-      <section>
-        <h2 class="section-title">Nhạc nổi bật</h2>
+          <p>Dễ dàng tạo playlist riêng của bạn.</p>
 
-        <div class="song-grid">
-          <div class="song-card">
-            <div class="song-image">
-              <img src="assets/images/songs/NoiNayCoAnh.png" alt="Song" />
-            </div>
+          <button>Tạo Playlist</button>
+        </div>
+      </aside>
 
-            <div class="song-info">
-              <div class="song-title">Nơi này có anh</div>
+      <!-- CONTENT -->
 
-              <div class="song-artist">Sơn Tùng M-TP</div>
+      <main class="content">
+        <!-- BANNER -->
 
-              <button class="play-btn">▶ Phát nhạc</button>
-            </div>
+        <section class="hero-banner">
+          <div class="banner-content">
+            <h1>Chào mừng đến với NhacVN</h1>
+
+            <p>Nghe hàng triệu bài hát miễn phí.</p>
+
+            <button>Khám phá ngay</button>
+          </div>
+        </section>
+
+        <!-- SONGS -->
+
+        <section>
+          <div class="section-header">
+            <h2>Bài hát thịnh hành</h2>
+
+            <a href="#"> Xem tất cả </a>
           </div>
 
-          <div class="song-item">Song 2</div>
+          <div class="song-grid">
+            <div class="song-card">
+              <img
+                src="assets/images/songs/NoiNayCoAnh.png"
+                alt="Nơi này có anh"
+              />
 
-          <div class="song-item">Song 3</div>
+              <h3>Nơi này có anh</h3>
 
-          <div class="song-item">Song 4</div>
-        </div>
-      </section>
+              <p>Sơn Tùng M-TP</p>
+            </div>
 
-      <!-- NHẠC MỚI -->
+            <div class="song-card">
+              <img src="assets/images/songs/BachNguyetQuan.jpg" alt="Song" />
 
-      <section>
-        <h2 class="section-title">Mới cập nhật</h2>
+              <h3>Bạch Nguyệt Quang</h3>
 
-        <div class="song-grid">
-          <div class="song-item">Song 5</div>
+              <p>VƯƠNG BÌNH</p>
+            </div>
 
-          <div class="song-item">Song 6</div>
+            <div class="song-card">
+              <img src="assets/images/songs/TungNgayYeuEm.png" alt="Song" />
 
-          <div class="song-item">Song 7</div>
+              <h3>Từng Ngày Yêu Em</h3>
 
-          <div class="song-item">Song 8</div>
-        </div>
-      </section>
+              <p>buitruonglinh</p>
+            </div>
 
-      <!-- NGHỆ SĨ NỔI BẬT -->
-      <section>
-        <h2 class="section-title">Nghệ sĩ nổi bật</h2>
+            <div class="song-card">
+              <img src="assets/images/songs/Em (feat.SOOBIN).jpg" alt="Song" />
 
-        <div class="artist-grid">
-          <!-- Artist 1 -->
+              <h3>Em (feat.SOOBIN)</h3>
 
-          <div class="artist-card">
-            <div class="artist-avatar">
+              <p>Binz, SOOBIN</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ARTISTS -->
+
+        <section>
+          <div class="section-header">
+            <h2>Nghệ sĩ nổi bật</h2>
+
+            <a href="#"> Xem tất cả </a>
+          </div>
+
+          <div class="artist-grid">
+            <div class="artist-card">
               <img src="assets/images/artists/sontung.jpg" alt="Sơn Tùng" />
+
+              <h3>Sơn Tùng M-TP</h3>
+
+              <p>Nghệ sĩ</p>
             </div>
 
-            <div class="artist-name">Sơn Tùng M-TP</div>
+            <div class="artist-card">
+              <img src="assets/images/artists/jack.jpg" alt="Jack" />
 
-            <div class="artist-song-count">Nghệ sĩ</div>
-          </div>
+              <h3>Jack-J97</h3>
 
-          <!-- Artist 2 -->
-
-          <div class="artist-card">
-            <div class="artist-avatar">
-              <img src="assets/images/artists/jack.jpg" alt="Jack-J97" />
+              <p>Nghệ sĩ</p>
             </div>
 
-            <div class="artist-name">Jack-J97</div>
-
-            <div class="artist-song-count">Nghệ sĩ</div>
-          </div>
-
-          <!-- Artist 3 -->
-
-          <div class="artist-card">
-            <div class="artist-avatar">
+            <div class="artist-card">
               <img
                 src="assets/images/artists/duongdomic.jpg"
                 alt="Dương Domic"
               />
+
+              <h3>Dương Domic</h3>
+
+              <p>Nghệ sĩ</p>
             </div>
+          </div>
+        </section>
+      </main>
+    </div>
 
-            <div class="artist-name">Dương Domic</div>
+    <!-- MUSIC PLAYER -->
 
-            <div class="artist-song-count">Nghệ sĩ</div>
+    <footer class="footer">
+      <div class="footer-content">
+        <h2>Nhóm 1</h2>
+
+        <div class="member-list">
+          <div class="member">
+            <h3>Nguyễn PhươngHuy</h3>
+            <p>Email: @gmail.com</p>
+          </div>
+
+          <div class="member">
+            <h3>Thành viên 2</h3>
+            <p>Email: tv2@gmail.com</p>
+          </div>
+
+          <div class="member">
+            <h3>Thành viên 3</h3>
+            <p>Email: tv3@gmail.com</p>
+          </div>
+
+          <div class="member">
+            <h3>Thành viên 4</h3>
+            <p>Email: tv4@gmail.com</p>
+          </div>
+
+          <div class="member">
+            <h3>Thành viên 5</h3>
+            <p>Email: tv5@gmail.com</p>
           </div>
         </div>
-      </section>
-    </main>
-
-    <!-- FOOTER -->
-
-    <footer>
-      <div class="container">
-        <h3>WEB NHẠC</h3>
-
-        <p>Nghe nhạc trực tuyến mọi lúc mọi nơi</p>
-
-        <p>Email: admin@webnhac.com</p>
-
-        <p>Hotline: 0123456789</p>
       </div>
     </footer>
   </body>

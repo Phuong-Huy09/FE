@@ -1,0 +1,129 @@
+/* PAGE */
+
+.songs-container {
+  max-width: 1200px;
+
+  margin: auto;
+
+  padding: 40px 20px;
+}
+
+/* TITLE */
+
+.page-title {
+  margin-bottom: 30px;
+}
+
+.page-title h1 {
+  font-size: 40px;
+
+  margin-bottom: 10px;
+}
+
+.page-title p {
+  color: #b3b3b3;
+}
+
+/* FILTER */
+
+.song-filter {
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 30px;
+}
+
+.song-filter button {
+  background: #282828;
+
+  color: white;
+
+  padding: 10px 20px;
+
+  border-radius: 20px;
+}
+
+.song-filter .active {
+  background: #1db954;
+}
+
+/* SONG LIST */
+
+.song-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+/* SONG ROW */
+
+.song-row {
+  background: #181818;
+
+  border-radius: 12px;
+
+  padding: 15px 20px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+.song-row:hover {
+  background: #282828;
+}
+
+/* INFO */
+
+.song-info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.song-info img {
+  width: 70px;
+
+  height: 70px;
+
+  object-fit: cover;
+
+  border-radius: 10px;
+}
+
+.song-info p {
+  color: #b3b3b3;
+}
+
+/* CATEGORY */
+
+.song-category {
+  color: #b3b3b3;
+}
+
+/* VIEW */
+
+.song-view {
+  color: #b3b3b3;
+}
+
+/* BUTTON */
+
+.play-btn {
+  background: #1db954;
+
+  padding: 10px 20px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+}
